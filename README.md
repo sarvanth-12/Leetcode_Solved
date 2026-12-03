@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0344-reverse-string) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 ## Sorting
 |  |
