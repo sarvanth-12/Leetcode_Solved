@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1672-richest-customer-wealth) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Binary Search
 |  |
@@ -101,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1480-running-sum-of-1d-array) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
