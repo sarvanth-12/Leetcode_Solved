@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
+| [0771-jewels-and-stones](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1108-defanging-an-ip-address) |
 ## Math
 |  |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
+| [0771-jewels-and-stones](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0771-jewels-and-stones) |
 ## Sorting
 |  |
 | ------- |
