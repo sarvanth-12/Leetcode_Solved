@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2235-add-two-integers](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2235-add-two-integers) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
 |  |
