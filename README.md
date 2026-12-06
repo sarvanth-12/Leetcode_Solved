@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1672-richest-customer-wealth) |
+| [1816-truncate-sentence](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1816-truncate-sentence) |
 | [1929-concatenation-of-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1929-concatenation-of-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1678-goal-parser-interpretation) |
+| [1816-truncate-sentence](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1816-truncate-sentence) |
 ## Math
 |  |
 | ------- |
