@@ -1,9 +1,7 @@
 class Solution(object):
     def findMissingElements(self, nums):
-        m=min(nums)
-        ma=max(nums)
         k=[]
-        for i in range(m,ma):
+        for i in range(min(nums),max(nums)):
             if i not in nums:
                 k.append(i)
         return k
