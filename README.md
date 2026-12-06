@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1929-concatenation-of-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1929-concatenation-of-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
 ## Two Pointers
 |  |
