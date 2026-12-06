@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1929-concatenation-of-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2798-number-of-employees-who-met-the-target) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
 |  |
@@ -84,11 +85,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
 | [0771-jewels-and-stones](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0771-jewels-and-stones) |
+| [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
+| [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
 ## Number Theory
 |  |
 | ------- |
