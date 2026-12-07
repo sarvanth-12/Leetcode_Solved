@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1688-count-of-matches-in-tournament](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2469-convert-the-temperature) |
 | [3280-convert-date-to-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3280-convert-date-to-binary) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
+| [1688-count-of-matches-in-tournament](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1929-concatenation-of-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
