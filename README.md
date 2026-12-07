@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1678-goal-parser-interpretation) |
 | [1816-truncate-sentence](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1816-truncate-sentence) |
+| [3280-convert-date-to-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3280-convert-date-to-binary) |
 ## Math
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2469-convert-the-temperature) |
+| [3280-convert-date-to-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3516-find-closest-person](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3516-find-closest-person) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
