@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2418-sort-the-people](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2418-sort-the-people) |
 | [3280-convert-date-to-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3280-convert-date-to-binary) |
+| [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3516-find-closest-person](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3516-find-closest-person) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
 ## Two Pointers
 |  |
