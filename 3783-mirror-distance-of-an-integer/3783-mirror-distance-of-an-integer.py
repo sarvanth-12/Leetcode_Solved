@@ -1,7 +1,6 @@
 class Solution(object):
     def mirrorDistance(self, n):
-        q=str(n)
-        m=q[::-1]
-        k=abs(n-int(m))
+        q=int(str(n)[::-1])
+        k=abs(n-q)
         return k
         
