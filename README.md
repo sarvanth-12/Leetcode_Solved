@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
 ## String
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -178,4 +180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2000-reverse-prefix-of-word) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
