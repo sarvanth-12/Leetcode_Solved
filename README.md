@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
 | [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3959-check-good-integer) |
 ## Two Pointers
 |  |
 | ------- |
