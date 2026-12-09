@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2678-number-of-senior-citizens](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2678-number-of-senior-citizens) |
 | [3280-convert-date-to-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3280-convert-date-to-binary) |
 | [3340-check-balanced-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3340-check-balanced-string) |
+| [3794-reverse-string-prefix](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0344-reverse-string) |
 | [2000-reverse-prefix-of-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2000-reverse-prefix-of-word) |
+| [3794-reverse-string-prefix](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3794-reverse-string-prefix) |
 ## Hash Table
 |  |
 | ------- |
