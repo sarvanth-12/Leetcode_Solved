@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
+| [3945-digit-frequency-score](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
 |  |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
+| [3945-digit-frequency-score](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3945-digit-frequency-score) |
 ## Sorting
 |  |
 | ------- |
