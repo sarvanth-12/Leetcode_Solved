@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2652-sum-multiples) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [2413-smallest-even-multiple](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2413-smallest-even-multiple) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
 |  |
