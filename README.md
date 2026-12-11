@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0020-valid-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2000-reverse-prefix-of-word) |
 ## Newton's Method
 |  |
@@ -237,4 +239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
