@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
+| [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -243,4 +244,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0020-valid-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
