@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
+| [3895-count-digit-appearances](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3895-count-digit-appearances) |
 | [3921-score-validator](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
