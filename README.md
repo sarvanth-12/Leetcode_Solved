@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2418-sort-the-people) |
 | [2678-number-of-senior-citizens](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2678-number-of-senior-citizens) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2942-find-words-containing-character) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
@@ -258,4 +259,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
+## Enumeration
+|  |
+| ------- |
+| [2778-sum-of-squares-of-special-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2778-sum-of-squares-of-special-elements) |
 <!---LeetCode Topics End-->
