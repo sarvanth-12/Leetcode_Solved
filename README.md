@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0414-third-maximum-number) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0414-third-maximum-number) |
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1748-sum-of-unique-elements) |
@@ -268,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
 ## Euler's Totient Function
 |  |
@@ -290,4 +295,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2427-number-of-common-factors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
