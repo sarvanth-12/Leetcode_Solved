@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## String
 |  |
 | ------- |
