@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0414-third-maximum-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1684-count-the-number-of-consistent-strings) |
