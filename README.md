@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0069-sqrtx) |
+| [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## String
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1486-xor-operation-in-an-array) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0344-reverse-string) |
 | [1089-duplicate-zeros](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1089-duplicate-zeros) |
 | [2000-reverse-prefix-of-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2000-reverse-prefix-of-word) |
@@ -303,4 +307,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
