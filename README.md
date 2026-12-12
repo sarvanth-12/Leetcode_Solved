@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Dynamic Programming
 |  |
@@ -276,5 +278,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2778-sum-of-squares-of-special-elements) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
