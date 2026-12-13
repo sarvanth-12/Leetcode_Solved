@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0414-third-maximum-number) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
 | [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -196,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -215,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0977-squares-of-a-sorted-array) |
