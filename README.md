@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2295-replace-elements-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2418-sort-the-people) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2553-separate-the-digits-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2678-number-of-senior-citizens) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1089-duplicate-zeros) |
 | [2000-reverse-prefix-of-word](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2000-reverse-prefix-of-word) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3794-reverse-string-prefix](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3794-reverse-string-prefix) |
 ## Hash Table
 |  |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2295-replace-elements-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2418-sort-the-people) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1859-sorting-the-sentence) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2418-sort-the-people](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2418-sort-the-people) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3467-transform-array-by-parity](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3467-transform-array-by-parity) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
 ## Number Theory
