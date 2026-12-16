@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0189-rotate-array) |
+| [0216-combination-sum-iii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0283-move-zeroes) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0047-permutations-ii) |
+| [0216-combination-sum-iii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0216-combination-sum-iii) |
 ## Greedy
 |  |
 | ------- |
