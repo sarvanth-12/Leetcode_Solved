@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2678-number-of-senior-citizens](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2678-number-of-senior-citizens) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2942-find-words-containing-character](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2942-find-words-containing-character) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3467-transform-array-by-parity](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3467-transform-array-by-parity) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2418-sort-the-people) |
 | [2678-number-of-senior-citizens](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2942-find-words-containing-character](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3110-score-of-a-string) |
 | [3280-convert-date-to-binary](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3280-convert-date-to-binary) |
