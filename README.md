@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3895-count-digit-appearances](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3895-count-digit-appearances) |
 | [3921-score-validator](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3467-transform-array-by-parity](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3467-transform-array-by-parity) |
 | [3731-find-missing-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3731-find-missing-elements) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 ## Number Theory
 |  |
 | ------- |
