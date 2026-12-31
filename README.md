@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3895-count-digit-appearances) |
 | [3921-score-validator](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
+| [4020-elevator-requests-i](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/4020-elevator-requests-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3921-score-validator](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/3959-check-good-integer) |
+| [4020-elevator-requests-i](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/4020-elevator-requests-i) |
 ## Two Pointers
 |  |
 | ------- |
