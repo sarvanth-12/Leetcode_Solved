@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
 | [0372-super-pow](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0372-super-pow) |
 | [0412-fizz-buzz](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0412-fizz-buzz) |
+| [0672-bulb-switcher-ii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0672-bulb-switcher-ii) |
 | [0989-add-to-array-form-of-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0989-add-to-array-form-of-integer) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1486-xor-operation-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -463,4 +465,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0075-sort-colors) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sarvanth-12/Leetcode_Solved/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
